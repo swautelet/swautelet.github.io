@@ -105,11 +105,11 @@ main { padding: 0 6vw 4rem; }
 
 h1 {
   margin: 0;
-  font-family: var(--display);
-  font-weight: 800;
+  font-family: "Bitcount Grid Double", var(--sans);
+  font-weight: 200;
   font-size: clamp(3.4rem, 9vw, 7.4rem);
-  line-height: 0.88;
-  letter-spacing: -0.045em;
+  line-height: 0.98;
+  letter-spacing: 0.04em;
 }
 
 .role {
