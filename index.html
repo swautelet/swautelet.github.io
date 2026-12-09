@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio and CV for the video game industry.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@380;500;640&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="top">
+    <a class="mark" href="#top">Portfolio</a>
+    <nav class="nav" aria-label="Page">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="kicker" id="availability"></p>
+      <h1 id="name"></h1>
+      <p class="role" id="role"></p>
+      <p class="summary" id="summary"></p>
+      <ul class="focus" id="focus"></ul>
+      <div class="hero-actions" id="hero-links"></div>
+    </section>
+
+    <section id="about" class="block">
+      <div class="block-label">
+        <span>01</span>
+        <h2>About</h2>
+      </div>
+      <div class="about" id="about-copy"></div>
+    </section>
+
+    <section id="skills" class="block">
+      <div class="block-label">
+        <span>02</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills" id="skills-grid"></div>
+    </section>
+
+    <section id="work" class="block">
+      <div class="block-label">
+        <span>03</span>
+        <h2>Projects</h2>
+      </div>
+      <div class="work-head">
+        <p class="hint">Edit <code>site.js</code> to replace the template and add your own work. Put screenshots in <code>assets/</code>.</p>
+        <div class="filters" id="filters" role="toolbar" aria-label="Filter projects"></div>
+      </div>
+      <div class="projects" id="projects"></div>
+      <p class="empty" id="empty" hidden>No project uses that tag yet.</p>
+    </section>
+
+    <section id="contact" class="block contact">
+      <div class="block-label">
+        <span>04</span>
+        <h2>Contact</h2>
+      </div>
+      <div>
+        <p class="contact-line" id="contact-line"></p>
+        <div class="hero-actions" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-name"></span>
+    <span>Built as a static page for GitHub Pages.</span>
+  </footer>
+
+  <dialog class="detail" id="detail">
+    <form method="dialog">
+      <button class="close" value="close" aria-label="Close">Close</button>
+    </form>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="site.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
