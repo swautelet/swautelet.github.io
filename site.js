@@ -55,7 +55,6 @@ window.SITE = {
         { label: "Repository", href: "work private and still in progress" },
         { label: "Video or build", href: "" }
       ],
-      template: true
     },
     {
       title: "Doomlike",
@@ -78,7 +77,46 @@ window.SITE = {
         { label: "Repository", href: "https://github.com/swautelet/cub3d" },
         { label: "Video or build", href: "" }
       ],
-      template: true
+    },
+    {
+      title: "Graphic engine ",
+      year: "2026",
+      role: "solo developer ",
+      context: "making a basic graphic engine on vulkan and improving progressively on it",
+      summary:
+        "I work on my own graphic engine to touch every step of rendering using vulkan api. I work on it to slowly add functionnality. I started with a basic version that can render a triangle and then i added more and more functionnality to it. I learned a lot about how to optimize the code and the graphic pipeline to make it run smoothly.",
+      did: [
+        "I learn about vulkan api and its capabilities.",
+        "I use libbraries to read files for 3d model and texture.",
+        "I added a basic physics engine.",
+      ],
+      tags: ["C++", "Engine"],
+      image: "assets/GraphicEngine.jpg",
+      imageAlt: "GraphicEngine project image",
+      links: [
+        { label: "Repository", href: "private repository" },
+        { label: "Video or build", href: "" }
+      ],
+    },
+    {
+      title: "Pong in javascript",
+      year: "2023",
+      role: "solo developer ",
+      context: "making a basic wbesite with a simple game and a backend to keep score and accounts.",
+      summary:
+        "I worked on a website to implement a simple game with a backend for keeping score and accounts working like a social network with friend request and public score. ",
+      did: [
+        "I learned about web development and how to implement a simple game in a website.",
+        "I made a backend separated from the frontend to keep score and accounts.",
+        "I learned about basic websecurity and how to protect the backend from attacks.",
+      ],
+      tags: ["C++", "web game"],
+      image: "assets/Transcendance.jpg",
+      imageAlt: "Transcendance project image",
+      links: [
+        { label: "Repository", href: "https://github.com/swautelet/ft_transcendance" },
+        { label: "Play demo", href: "demo.html" }
+      ]
     }
   ]
 };

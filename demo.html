@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transcendance Pong Demo — Simon Wautelet</title>
+  <meta name="description" content="Play a standalone Pong demo inspired by Transcendance.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@380;500;640&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="index.html#work">Portfolio</a>
+    <a class="demo-nav" href="index.html#work">Back to projects</a>
+  </header>
+
+  <main class="demo-main">
+    <p class="demo-kicker">Standalone browser demo · no login or backend</p>
+    <h1 class="demo-title">Transcendance<br><span>Pong</span></h1>
+    <p class="demo-intro">Move freely around your half of the court, collect power-ups, and beat the computer. First to 10 points wins.</p>
+
+    <section class="demo-panel" aria-label="Pong game">
+      <div class="demo-score" aria-live="polite">
+        <div><span class="score-label">YOU</span><strong id="player-score">0</strong></div>
+        <span class="score-divider">:</span>
+        <div><span class="score-label">CPU</span><strong id="cpu-score">0</strong></div>
+      </div>
+      <p class="pickup-count" aria-live="polite">Pickups on court: <strong id="bonus-count">0</strong></p>
+      <canvas id="pong" width="900" height="600" tabindex="0" role="img"
+        aria-label="Pong game board. Move your paddle with W, A, S, D or the arrow keys.">
+        Pong game. Move your paddle with W, A, S, D or the arrow keys.
+      </canvas>
+      <p class="game-status" id="game-status" aria-live="polite">Press Start game to serve.</p>
+      <div class="demo-actions">
+        <button class="demo-button" id="start-button" type="button">Start game</button>
+        <button class="demo-button demo-button-secondary" id="reset-button" type="button">Restart</button>
+      </div>
+      <div class="touch-controls" role="group" aria-label="Touch paddle controls">
+        <button class="demo-button demo-button-secondary" type="button" data-key="w" aria-label="Move paddle up">↑</button>
+        <button class="demo-button demo-button-secondary" type="button" data-key="a" aria-label="Move paddle left">←</button>
+        <button class="demo-button demo-button-secondary" type="button" data-key="s" aria-label="Move paddle down">↓</button>
+        <button class="demo-button demo-button-secondary" type="button" data-key="d" aria-label="Move paddle right">→</button>
+      </div>
+      <p class="game-help">Move with <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or the arrow keys. Touch controls are available on phones.</p>
+      <p class="bonus-help">Pickups: <strong>×2</strong> adds a ball, <strong>+1</strong> adds a point to each goal, <strong>SPD</strong> speeds up your paddle, <strong>BIG</strong> grows your paddle, and <strong>SM</strong> shrinks your opponent's. Paddle upgrades reset after a point.</p>
+    </section>
+    <p class="demo-note">Standalone demo inspired by the original game's movement and power-ups. Matchmaking, accounts, and online features are not included.</p>
+  </main>
+
+  <footer class="foot">
+    <span>Simon Wautelet</span>
+    <span>Transcendance · Pong demo</span>
+  </footer>
+  <script src="pong-demo.js"></script>
+</body>
+</html>

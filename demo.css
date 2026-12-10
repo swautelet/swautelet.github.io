@@ -1,0 +1,214 @@
+ .demo-nav {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.demo-nav:hover,
+.demo-nav:focus-visible { color: var(--ink); }
+
+.demo-main {
+  width: min(100% - 12vw, 66rem);
+  margin: 0 auto;
+  padding-top: clamp(2.5rem, 8vh, 5rem);
+  padding-bottom: 4rem;
+}
+
+.demo-kicker,
+.score-label,
+.game-status,
+.game-help,
+.demo-note {
+  font-family: var(--mono);
+}
+
+.demo-kicker {
+  margin: 0 0 0.8rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.demo-title {
+  font-family: var(--display);
+  font-size: clamp(3rem, 9vw, 6rem);
+  line-height: 0.95;
+}
+
+.demo-title span { color: var(--accent); }
+
+.demo-intro {
+  margin: 1.2rem 0 2rem;
+  color: #ddd6c8;
+  font-size: 1.1rem;
+}
+
+.demo-panel {
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+}
+
+.demo-score {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1.5rem, 6vw, 4rem);
+  margin-bottom: 1rem;
+}
+
+.demo-score > div {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.score-label {
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.demo-score strong {
+  color: var(--accent);
+  font-family: var(--display);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.score-divider {
+  color: var(--muted);
+  font-family: var(--mono);
+}
+
+.pickup-count {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.pickup-count strong { color: var(--accent); }
+
+#pong {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #3b4133;
+  border-radius: 0.5rem;
+  background: #10120f;
+  touch-action: none;
+}
+
+#pong:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.game-status {
+  min-height: 1.5em;
+  margin: 1rem 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.demo-actions,
+.touch-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.demo-button {
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 640;
+  cursor: pointer;
+}
+
+.demo-button:hover,
+.demo-button:focus-visible { transform: translateY(-1px); }
+
+.demo-button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.demo-button-secondary {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--ink);
+}
+
+.touch-controls {
+  display: none;
+  margin-top: 0.75rem;
+}
+
+.game-help {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.game-help kbd {
+  border: 1px solid var(--line);
+  border-radius: 0.25rem;
+  padding: 0.1rem 0.3rem;
+  color: var(--ink);
+}
+
+.bonus-help {
+  margin: 1rem auto 0;
+  max-width: 46rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.bonus-help strong {
+  color: var(--accent);
+  font-family: var(--mono);
+}
+
+.demo-note {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 860px) {
+  .demo-main { width: auto; margin: 0 1.1rem; }
+}
+
+@media (pointer: coarse) {
+  .touch-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 3.5rem);
+    grid-template-areas:
+      ". up ."
+      "left down right";
+    justify-content: center;
+    margin-top: 0.75rem;
+  }
+  .touch-controls .demo-button {
+    min-width: 3.5rem;
+    min-height: 3.5rem;
+    padding: 0;
+    font-size: 1.25rem;
+    touch-action: none;
+  }
+  .touch-controls [data-key="w"] { grid-area: up; }
+  .touch-controls [data-key="a"] { grid-area: left; }
+  .touch-controls [data-key="s"] { grid-area: down; }
+  .touch-controls [data-key="d"] { grid-area: right; }
+}
