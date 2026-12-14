@@ -70,7 +70,7 @@ window.SITE = {
         "Implemented player movement, jumping, basic physics, enemy AI, and real-time-based movement."
       ],
       tags: ["C++", "Gameplay", "Engine"],
-      image: "assets/Doomlike.jpg",
+      image: "assets/Doomlike.png",
       imageAlt: "Doomlike project image",
       links: [
         { label: "Repository", href: "https://github.com/swautelet/cub3d" },
@@ -110,7 +110,7 @@ window.SITE = {
         "Applied basic web security practices to protect backend endpoints."
       ],
       tags: ["JavaScript", "Web", "Backend"],
-      image: "assets/Transcendance.jpg",
+      image: "assets/Transcendance.png", 
       imageAlt: "Transcendance project image",
       links: [
         { label: "Repository", href: "https://github.com/swautelet/ft_transcendance" },
