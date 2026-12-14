@@ -5,9 +5,9 @@
  */
 window.SITE = {
   name: "Simon Wautelet",
-  role: "gameplay programmer",
+  role: "Gameplay Programmer",
   location: "Ecaussines, Belgium",
-  availability: "looking for work",
+  availability: "Open to opportunities",
   email: "symonwautelet@gmail.com",
   github: "https://github.com/swautelet",
   links: [
@@ -15,62 +15,62 @@ window.SITE = {
     { label: "Email", href: "mailto:symonwautelet@gmail.com" }
   ],
   summary:
-    "I love to build new world or debug axisting problem. I have a strong logic and a passion for videogame.",
-  focus: ["Gameplay", "Engine", "interface"],
+    "C++ programmer with experience across large-scale banking systems and cross-platform game development. I enjoy turning complex technical problems into reliable gameplay and engine features.",
+  focus: ["Gameplay", "Porting", "Engine & Tools"],
   about: [
-    "I have experience with coding in c++ reliable code in the long run i started in the banking industry with large scale codebase and now i began working in videogame by porting videogame from pc to consoles.",
-    "I learned visual studio visual studio code sql and am familiar with linux, windows, xbox, switch 1 and 2, ps4, ps5. I worked in a big team and in small team and always find my place in it. I mainly code in c++ but learn and used other language as needed for small side projects like python, php, javascript, java."
+    "I began my career at Clearstream, developing C++ software in a large, established codebase within a regulated financial environment. This experience strengthened my ability to write maintainable code, investigate production issues, and work carefully across complex systems.",
+    "I am now applying that foundation to the video game industry by porting Fiesta Online to consoles at Firefalcom. I have worked in both large and small teams and am comfortable debugging, profiling, and adapting existing code for Linux, Windows, Xbox, Nintendo Switch, PlayStation 4, and PlayStation 5.",
+    "I am primarily a C++ programmer, with additional experience in C, Python, JavaScript, PHP, SQL, and Java through professional and personal projects."
   ],
   skills: [
     {
       title: "Languages",
-      items: ["C", "C++", "python" , "javascript", "php"]
+      items: ["C++", "C", "Python", "JavaScript", "PHP", "SQL", "Java"]
     },
     {
-      title: "Games",
-      items: ["Gameplay", "Rendering", "interface"]
+      title: "Game Development",
+      items: ["Gameplay", "Rendering", "UI", "Console Porting"]
     },
     {
       title: "Tools",
-      items: ["Git", "renderdoc", "Jenkins", "Jira", "CMake", "Make"]
+      items: ["Visual Studio", "VS Code", "Git", "RenderDoc", "Jenkins", "Jira", "CMake", "Make"]
     }
   ],
   projects: [
     {
       title: "Fiesta Online",
       year: "2026",
-      role: "platform developper",
-      context: "part of the team in firefalcom",
+      role: "Console Platform Developer",
+      context: "Firefalcom",
       summary:
-        "we were working on porting fiesta online from pc to all console platform switch ps4 and xbox. We were using the framework developped by firefalcom Mojito to correct the code and moake it works on all supports. as the original version were based on directx and windows and we changed it to use bgfx and being system agnostic.",
+        "Ported a long-running PC MMO to Nintendo Switch, PlayStation 4, PlayStation 5, and Xbox using Firefalcom's Mojito framework. Reworked platform-specific DirectX and Windows code to use the cross-platform bgfx graphics API.",
       did: [
-        "I solved issues as they were reported by ou QA. Whatever if they were visual issues, crash or gameplay.",
-        "I created new interfaces to use with a controller instead of the keyboard and mouse.",
-        "I solved the lack of number of button with combination easily accessible with the controller and visual highlight to go with it and make the whole more readable."
+        "Investigated and fixed crash, rendering, and gameplay issues reported by QA across multiple platforms.",
+        "Adapted keyboard and mouse interfaces for controller input.",
+        "Designed accessible controller shortcuts and clear visual feedback to replace the limited console button set."
       ],
-      tags: ["C++", "Gameplay"],
+      tags: ["C++", "Gameplay", "Porting"],
       image: "assets/FiestaOnline.jpg",
       imageAlt: "Fiesta Online project image",
       links: [
-        { label: "Repository", href: "work private and still in progress" },
+        { label: "Repository", href: "" },
         { label: "Video or build", href: "" }
       ],
     },
     {
-      title: "Doomlike",
+      title: "Doom-Inspired Rendering Engine",
       year: "2023",
-      role: "solo developer ",
-      context: "basic project to build a retro doomlike graphic engine",
+      role: "Solo Developer",
+      context: "Retro 2.5D game engine",
       summary:
-        "I wanted to learn how a small graphic engine like doom could work so efficiently it can run on any device from nowaday. So I started to build my own and see what I can do with it like add high resolution texture and such. I learned a lot about how to optimize the code and the graphic pipeline to make it run smoothly.",
+        "Built a Doom-inspired 2.5D engine to explore rendering, performance, level loading, physics, and AI. Compared frame-rate-dependent and processor-clock-based updates to keep movement consistent across devices.",
       did: [
-        "I used a simplified graphic api to implement the rendering functionality.",
-        "I created a basic level reader to design and test levels.",
-        "I added options to use high or low level texture resolution and see how it impact the performance and the visual quality.",
-        "Only the basic version is public as i made it private as i improved on it and continued working on it on another repo.",
-        "There is a basic version running synchronised on the framerate and another one synchronised on eal time following the processor clock to make it run at the same speed on any devide. I also added a basic physics engine to make the player move and jump in a more realistic way even though the shooting is still in 2d and the player can only move in 2d. I also added a basic AI to make the enemies move and shoot at the player."
+        "Implemented rendering through a simplified graphics API.",
+        "Created a level reader for designing and testing environments.",
+        "Added low- and high-resolution texture modes to compare visual quality and performance.",
+        "Implemented player movement, jumping, basic physics, enemy AI, and real-time-based movement."
       ],
-      tags: ["C++", "Gameplay"],
+      tags: ["C++", "Gameplay", "Engine"],
       image: "assets/Doomlike.jpg",
       imageAlt: "Doomlike project image",
       links: [
@@ -79,38 +79,38 @@ window.SITE = {
       ],
     },
     {
-      title: "Graphic engine ",
+      title: "Vulkan Graphics Engine",
       year: "2026",
-      role: "solo developer ",
-      context: "making a basic graphic engine on vulkan and improving progressively on it",
+      role: "Solo Developer",
+      context: "Low-level rendering project",
       summary:
-        "I work on my own graphic engine to touch every step of rendering using vulkan api. I work on it to slowly add functionnality. I started with a basic version that can render a triangle and then i added more and more functionnality to it. I learned a lot about how to optimize the code and the graphic pipeline to make it run smoothly.",
+        "Developing a Vulkan-based graphics engine incrementally, starting from a basic triangle renderer and expanding the project with 3D rendering, resource loading, and physics.",
       did: [
-        "I learn about vulkan api and its capabilities.",
-        "I use libbraries to read files for 3d model and texture.",
-        "I added a basic physics engine.",
+        "Built the Vulkan rendering pipeline and supporting graphics infrastructure.",
+        "Integrated libraries for loading 3D models and textures.",
+        "Added basic physics for engine experimentation."
       ],
       tags: ["C++", "Engine"],
       image: "assets/GraphicEngine.jpg",
       imageAlt: "GraphicEngine project image",
       links: [
-        { label: "Repository", href: "private repository" },
+        { label: "Repository", href: "" },
         { label: "Video or build", href: "" }
       ],
     },
     {
-      title: "Pong in javascript",
+      title: "Pong Web Game",
       year: "2023",
-      role: "solo developer ",
-      context: "making a basic wbesite with a simple game and a backend to keep score and accounts.",
+      role: "Solo Developer",
+      context: "Full-stack web game",
       summary:
-        "I worked on a website to implement a simple game with a backend for keeping score and accounts working like a social network with friend request and public score. ",
+        "Created a browser-based Pong game with accounts, public scores, friend requests, and a separate backend for persistent game data.",
       did: [
-        "I learned about web development and how to implement a simple game in a website.",
-        "I made a backend separated from the frontend to keep score and accounts.",
-        "I learned about basic websecurity and how to protect the backend from attacks.",
+        "Implemented real-time gameplay and game state in JavaScript.",
+        "Built a separate backend for authentication, scores, and social features.",
+        "Applied basic web security practices to protect backend endpoints."
       ],
-      tags: ["C++", "web game"],
+      tags: ["JavaScript", "Web", "Backend"],
       image: "assets/Transcendance.jpg",
       imageAlt: "Transcendance project image",
       links: [
