@@ -1,8 +1,3 @@
-/**
- * Portfolio content.
- * Edit this file, save, and refresh the page.
- * Duplicate a project object to add another one. Delete the template when you are done with it.
- */
 window.SITE = {
   name: "Simon Wautelet",
   role: "Gameplay Programmer",
@@ -32,8 +27,12 @@ window.SITE = {
       items: ["Gameplay", "Rendering", "UI", "Console Porting"]
     },
     {
+      title: "Graphics",
+      items: ["Vulkan", "bgfx", "DirectX", "RenderDoc"]
+    },
+    {
       title: "Tools",
-      items: ["Visual Studio", "VS Code", "Git", "RenderDoc", "Jenkins", "Jira", "CMake", "Make"]
+      items: ["Visual Studio", "VS Code", "Git", "Jenkins", "Jira", "CMake", "Make"]
     }
   ],
   projects: [
@@ -49,7 +48,7 @@ window.SITE = {
         "Adapted keyboard and mouse interfaces for controller input.",
         "Designed accessible controller shortcuts and clear visual feedback to replace the limited console button set."
       ],
-      tags: ["C++", "Gameplay", "Porting"],
+      tags: ["C++", "Gameplay", "Porting", "bgfx"],
       image: "assets/FiestaOnline.jpg",
       imageAlt: "Fiesta Online project image",
       links: [
@@ -90,7 +89,7 @@ window.SITE = {
         "Integrated libraries for loading 3D models and textures.",
         "Added basic physics for engine experimentation."
       ],
-      tags: ["C++", "Engine"],
+      tags: ["C++", "Engine", "Vulkan"],
       image: "assets/GraphicEngine.jpg",
       imageAlt: "GraphicEngine project image",
       links: [

@@ -82,11 +82,11 @@ a { color: inherit; }
 main { padding: 0 6vw 4rem; }
 
 .hero {
-  min-height: calc(100vh - 4.5rem);
+  min-height: min(44rem, calc(100vh - 4.5rem));
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  padding: 8vh 0 10vh;
+  justify-content: center;
+  padding: 7vh 0 9vh;
   max-width: 62rem;
 }
 
@@ -101,7 +101,20 @@ main { padding: 0 6vw 4rem; }
   color: var(--muted);
 }
 
-.kicker { text-transform: uppercase; margin: 0 0 1.2rem; }
+.kicker {
+  width: fit-content;
+  margin: 0 0 1.2rem;
+  padding: 0.42rem 0.78rem;
+  border: 1px solid rgba(214, 242, 92, 0.42);
+  border-radius: 999px;
+  background: rgba(214, 242, 92, 0.08);
+  color: var(--accent);
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
 
 h1 {
   margin: 0;
